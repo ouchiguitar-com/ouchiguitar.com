@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#2D4A35">
+<title>おうちギターレッスン｜名古屋市近郊 出張ギター教室 初心者歓迎</title>
+<meta name="description" content="名古屋市近郊、ご自宅へ伺う訪問型ギターレッスン。初心者歓迎・楽譜不要・入会金なし。体験レッスン60分1,000円。ギターを持ち運ばなくてOKです。">
+<meta name="keywords" content="ギターレッスン,名古屋,出張,訪問,初心者,弾き語り,おうちギターレッスン">
+<meta property="og:title" content="おうちギターレッスン｜名古屋市近郊 出張ギター教室">
+<meta property="og:description" content="ギターを持ち運ばなくてOK。ご自宅で受けられる初心者向けギターレッスン。体験60分1,000円。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@400;500;600;700;800&family=Noto+Serif+JP:wght@300;400;500&family=Cormorant:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --c-cream:#F8F4EE;--c-ivory:#EEE8DC;--c-parchment:#E4DAC6;--c-tan:#C8B89A;
+  --c-mocha:#8C7456;--c-espresso:#4A3728;--c-bark:#3A2A1C;
+  --c-forest:#2D4A35;--c-fern:#3E5E46;--c-sage:#5A7A52;--c-leaf:#7A9E6E;--c-mint:#A8C89A;
+  --c-gold:#B89068;--c-amber:#D4A868;--c-line:#06C755;
+  --c-txt:#2C211A;--c-txt-mid:#5A4636;--c-txt-soft:#8C7A68;--c-txt-mute:#B0A090;
+  --sh-xs:0 1px 4px rgba(44,33,26,.07);--sh-sm:0 2px 12px rgba(44,33,26,.09);
+  --sh-md:0 6px 28px rgba(44,33,26,.12);--sh-lg:0 16px 56px rgba(44,33,26,.15);
+  --sh-xl:0 28px 80px rgba(44,33,26,.18);
+  --r-xs:6px;--r-sm:12px;--r-md:20px;--r-lg:32px;--r-xl:48px;--r-full:9999px;
+  --sec-py:clamp(5rem,11vw,10rem);--wrap:1080px;--gutter:clamp(1.4rem,5vw,4rem);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;font-size:16px;text-size-adjust:100%;-webkit-text-size-adjust:100%}
+body{background:var(--c-cream);color:var(--c-txt);font-family:'Noto Serif JP','Hiragino Mincho ProN','Yu Mincho',serif;line-height:1.85;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{cursor:pointer;border:none;background:none;font:inherit}
+ul,ol{list-style:none}
+:focus-visible{outline:3px solid var(--c-sage);outline-offset:3px;border-radius:4px}
+body::after{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)' opacity='.028'/%3E%3C/svg%3E");pointer-events:none;z-index:9000}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:var(--gutter)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .75s ease,transform .75s ease}
+.reveal.in{opacity:1;transform:none}
+.reveal-d1{transition-delay:.1s}.reveal-d2{transition-delay:.18s}.reveal-d3{transition-delay:.26s}
+.reveal-d4{transition-delay:.34s}.reveal-d5{transition-delay:.42s}.reveal-d6{transition-delay:.5s}
+.sec-label{display:inline-flex;align-items:center;gap:.6rem;font-family:'Cormorant',serif;font-size:.78rem;letter-spacing:.38em;text-transform:uppercase;color:var(--c-mocha);margin-bottom:1.1rem}
+.sec-label::before{content:'';display:block;width:22px;height:1px;background:var(--c-tan)}
+.sec-title{font-family:'Shippori Mincho B1',serif;font-size:clamp(1.9rem,4.2vw,3.2rem);font-weight:700;color:var(--c-espresso);letter-spacing:-.01em;line-height:1.3}
+.sec-title em{font-style:normal;color:var(--c-forest)}
+.sec-sub{font-size:clamp(.9rem,1.8vw,1rem);color:var(--c-txt-mid);font-weight:300;line-height:2;margin-top:1rem}
+.rule{width:48px;height:2px;background:linear-gradient(90deg,var(--c-forest),var(--c-leaf));border-radius:2px;margin-top:1.4rem}
+.rule.center{margin-inline:auto}
+
+/* ── Nav ── */
+#nav{position:fixed;top:0;inset-inline:0;z-index:800;padding:.9rem var(--gutter);display:flex;align-items:center;justify-content:space-between;gap:1rem;transition:background .4s,box-shadow .4s}
+#nav.scrolled{background:rgba(248,244,238,.93);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 1px 0 rgba(139,116,86,.18)}
+.nav-brand{font-family:'Shippori Mincho B1',serif;font-size:1rem;font-weight:700;color:var(--c-espresso);letter-spacing:.06em;display:flex;align-items:center;gap:.5rem}
+.nav-brand-icon{width:30px;height:30px;background:var(--c-forest);border-radius:50%;display:grid;place-items:center;color:var(--c-cream);font-size:1rem;flex-shrink:0}
+.nav-btn{display:inline-flex;align-items:center;gap:.45rem;background:var(--c-forest);color:var(--c-cream);font-family:'Shippori Mincho B1',serif;font-size:.8rem;font-weight:600;letter-spacing:.06em;padding:.55rem 1.3rem;border-radius:var(--r-full);transition:background .25s,transform .2s,box-shadow .2s;white-space:nowrap;box-shadow:0 4px 16px rgba(45,74,53,.28)}
+.nav-btn:hover{background:#1E3325;transform:translateY(-1px);box-shadow:0 6px 20px rgba(45,74,53,.35)}
+
+/* ── Hero ── */
+#hero{min-height:100svh;min-height:100vh;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden;background:linear-gradient(158deg,#EEE8DC 0%,#E4DAC6 45%,#D8CEBC 100%)}
+.hero-bg{position:absolute;inset:0;pointer-events:none}
+.hero-bg::before{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(172deg,transparent,transparent 10px,rgba(138,116,86,.032) 10px,rgba(138,116,86,.032) 11px)}
+.hero-glow-1{position:absolute;width:clamp(280px,50vw,560px);height:clamp(280px,50vw,560px);border-radius:50%;background:radial-gradient(circle,rgba(45,74,53,.09),transparent 70%);top:-8%;right:-6%}
+.hero-glow-2{position:absolute;width:clamp(180px,32vw,380px);height:clamp(180px,32vw,380px);border-radius:50%;background:radial-gradient(circle,rgba(184,144,104,.13),transparent 70%);bottom:8%;left:-4%}
+.hero-deco-guitar{position:absolute;right:clamp(-3rem,4vw,2rem);bottom:0;width:clamp(200px,28vw,420px);opacity:.06;pointer-events:none}
+.hero-inner{position:relative;z-index:2;padding-block:clamp(6rem,16vh,9rem) clamp(4rem,10vh,7rem);display:flex;flex-direction:column;align-items:flex-start}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:.8rem;font-family:'Cormorant',serif;font-size:clamp(.72rem,1.6vw,.85rem);letter-spacing:.4em;text-transform:uppercase;color:var(--c-mocha);margin-bottom:1.8rem;opacity:0;animation:fadeUp .8s ease .15s forwards}
+.hero-eyebrow span{display:block;width:30px;height:1px;background:var(--c-tan)}
+.hero-h1{font-family:'Shippori Mincho B1',serif;font-size:clamp(2.8rem,7.5vw,6rem);font-weight:800;color:var(--c-espresso);line-height:1.18;letter-spacing:-.02em;margin-bottom:1.1rem;opacity:0;animation:fadeUp .9s ease .3s forwards}
+.hero-h1 mark{background:none;color:var(--c-forest);position:relative;display:inline-block}
+.hero-h1 mark::after{content:'';position:absolute;bottom:.04em;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--c-leaf),var(--c-sage));border-radius:2px;opacity:.55}
+.hero-body{font-size:clamp(1rem,2vw,1.15rem);color:var(--c-txt-mid);font-weight:300;line-height:2.1;max-width:480px;margin-bottom:clamp(2rem,4vw,3rem);opacity:0;animation:fadeUp .9s ease .5s forwards}
+.hero-body strong{font-weight:500;color:var(--c-espresso)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.9rem;opacity:0;animation:fadeUp .9s ease .7s forwards}
+.btn-primary{display:inline-flex;align-items:center;gap:.55rem;background:var(--c-forest);color:var(--c-cream);font-family:'Shippori Mincho B1',serif;font-size:clamp(.95rem,1.8vw,1.08rem);font-weight:700;letter-spacing:.05em;padding:clamp(.9rem,2vw,1.1rem) clamp(1.6rem,3.5vw,2.6rem);border-radius:var(--r-full);transition:background .3s,transform .3s,box-shadow .3s;box-shadow:0 8px 28px rgba(45,74,53,.32);position:relative;overflow:hidden}
+.btn-primary::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.1),transparent 60%);pointer-events:none}
+.btn-primary:hover{background:#1A2E22;transform:translateY(-2px) scale(1.02);box-shadow:0 12px 36px rgba(45,74,53,.38)}
+.btn-line{display:inline-flex;align-items:center;gap:.55rem;background:#06C755;color:#fff;font-family:'Shippori Mincho B1',serif;font-size:clamp(.95rem,1.8vw,1.08rem);font-weight:700;letter-spacing:.05em;padding:clamp(.9rem,2vw,1.1rem) clamp(1.6rem,3.5vw,2.6rem);border-radius:var(--r-full);transition:background .25s,transform .25s,box-shadow .25s;box-shadow:0 8px 28px rgba(6,199,85,.32)}
+.btn-line:hover{background:#04a844;transform:translateY(-2px);box-shadow:0 12px 36px rgba(6,199,85,.4)}
+.btn-line svg,.btn-primary svg{width:20px;height:20px;fill:currentColor;flex-shrink:0}
+.hero-price-note{margin-top:1.4rem;display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;color:var(--c-txt-soft);opacity:0;animation:fadeUp .8s ease .95s forwards}
+.hero-price-note::before{content:'✦';color:var(--c-amber)}
+.hero-scroll{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:.4rem;opacity:0;animation:fadeIn 1s ease 1.4s forwards}
+.scroll-label{font-family:'Cormorant',serif;font-size:.68rem;letter-spacing:.3em;text-transform:uppercase;color:var(--c-mocha)}
+.scroll-track{width:1px;height:44px;background:linear-gradient(to bottom,var(--c-tan),transparent);animation:scrollPulse 2.2s ease infinite}
+
+/* ── Worries ── */
+#worries{background:var(--c-ivory);padding-block:var(--sec-py);position:relative;overflow:hidden}
+#worries::before{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(170deg,transparent,transparent 12px,rgba(138,116,86,.025) 12px,rgba(138,116,86,.025) 13px)}
+.worries-head{text-align:center;margin-bottom:clamp(2.5rem,5vw,4rem)}
+.worry-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem;max-width:920px;margin-inline:auto}
+.worry-card{background:var(--c-cream);border-radius:var(--r-md);padding:1.6rem 1.5rem;display:flex;align-items:flex-start;gap:1rem;box-shadow:var(--sh-sm);border:1px solid rgba(200,184,154,.28);position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.worry-card::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(to bottom,var(--c-leaf),var(--c-forest))}
+.worry-card:hover{transform:translateY(-3px);box-shadow:var(--sh-md)}
+.worry-icon{width:42px;height:42px;border-radius:10px;background:linear-gradient(135deg,var(--c-forest),var(--c-fern));display:grid;place-items:center;font-size:1.2rem;flex-shrink:0}
+.worry-text{font-family:'Shippori Mincho B1',serif;font-size:.97rem;font-weight:600;color:var(--c-espresso);line-height:1.55}
+.worry-sub{display:block;font-size:.78rem;font-weight:300;color:var(--c-txt-soft);margin-top:.3rem;line-height:1.6}
+
+/* ── Reasons ── */
+#reasons{background:var(--c-cream);padding-block:var(--sec-py)}
+.reasons-head{text-align:center;margin-bottom:clamp(3rem,6vw,5rem)}
+.reasons-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(1rem,2.5vw,1.75rem)}
+.reason-card{background:#fff;border-radius:var(--r-lg);padding:clamp(1.8rem,3.5vw,2.8rem) clamp(1.5rem,3vw,2.2rem);box-shadow:var(--sh-sm);border:1px solid rgba(200,184,154,.22);position:relative;overflow:hidden;transition:transform .35s,box-shadow .35s}
+.reason-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--c-forest),var(--c-leaf),var(--c-amber));transform:scaleX(0);transform-origin:left;transition:transform .4s ease}
+.reason-card:hover{transform:translateY(-5px);box-shadow:var(--sh-md)}
+.reason-card:hover::after{transform:scaleX(1)}
+.reason-num{font-family:'Cormorant',serif;font-size:3rem;font-weight:300;color:rgba(45,74,53,.1);line-height:1;margin-bottom:.8rem}
+.reason-icon{width:52px;height:52px;border-radius:var(--r-sm);background:linear-gradient(135deg,rgba(45,74,53,.07),rgba(45,74,53,.12));border:1px solid rgba(45,74,53,.1);display:grid;place-items:center;font-size:1.4rem;margin-bottom:1.2rem}
+.reason-title{font-family:'Shippori Mincho B1',serif;font-size:1.1rem;font-weight:700;color:var(--c-espresso);margin-bottom:.65rem}
+.reason-desc{font-size:.88rem;color:var(--c-txt-mid);line-height:2;font-weight:300}
+
+/* ── Lessons ── */
+#lessons{background:var(--c-espresso);padding-block:var(--sec-py);position:relative;overflow:hidden}
+#lessons::before{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(168deg,transparent,transparent 10px,rgba(255,255,255,.018) 10px,rgba(255,255,255,.018) 11px)}
+.lessons-inner{display:grid;grid-template-columns:1fr 1fr;gap:clamp(3rem,6vw,6rem);align-items:start}
+.lessons-img{border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--sh-xl);aspect-ratio:3/4;position:relative}
+.lessons-img img{width:100%;height:100%;object-fit:cover;opacity:.82}
+.lessons-img-overlay{position:absolute;inset:0;background:linear-gradient(160deg,rgba(44,33,26,.35),rgba(45,74,53,.2))}
+.lessons-content .sec-label{color:var(--c-amber)}
+.lessons-content .sec-title{color:var(--c-cream)}
+.lessons-content .rule{background:linear-gradient(90deg,var(--c-amber),var(--c-gold))}
+.lesson-tags{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.8rem}
+.ltag{display:inline-flex;align-items:center;gap:.45rem;background:rgba(248,244,238,.07);border:1px solid rgba(248,244,238,.14);color:var(--c-cream);font-family:'Shippori Mincho B1',serif;font-size:.85rem;font-weight:500;padding:.5rem 1rem;border-radius:var(--r-full);letter-spacing:.04em;transition:background .25s,border-color .25s}
+.ltag:hover{background:rgba(248,244,238,.13);border-color:rgba(212,168,104,.4)}
+.ltag-dot{width:5px;height:5px;border-radius:50%;background:var(--c-amber);flex-shrink:0}
+.genre-wrap{margin-top:2.2rem;padding-top:2rem;border-top:1px solid rgba(248,244,238,.1)}
+.genre-label-txt{font-family:'Cormorant',serif;font-size:.75rem;letter-spacing:.35em;text-transform:uppercase;color:var(--c-tan);margin-bottom:1rem;display:block}
+.genre-tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.gtag{display:inline-block;background:rgba(45,74,53,.6);border:1px solid rgba(90,122,82,.4);color:var(--c-mint);font-size:.78rem;padding:.3rem .8rem;border-radius:var(--r-full);letter-spacing:.04em}
+
+/* ── For Whom ── */
+#forwho{background:var(--c-ivory);padding-block:var(--sec-py)}
+.forwho-head{text-align:center;margin-bottom:clamp(2.5rem,5vw,4rem)}
+.forwho-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem;max-width:900px;margin-inline:auto}
+.forwho-item{background:var(--c-cream);border-radius:var(--r-md);padding:1.4rem 1.5rem;display:flex;align-items:center;gap:1rem;box-shadow:var(--sh-xs);border:1px solid rgba(200,184,154,.25);transition:transform .28s,box-shadow .28s}
+.forwho-item:hover{transform:translateY(-3px);box-shadow:var(--sh-sm)}
+.forwho-check{width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,var(--c-forest),var(--c-sage));display:grid;place-items:center;flex-shrink:0}
+.forwho-check svg{width:14px;height:14px;stroke:#fff;fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.forwho-txt{font-family:'Shippori Mincho B1',serif;font-size:.95rem;font-weight:600;color:var(--c-espresso)}
+
+/* ── Pricing ── */
+#pricing{background:var(--c-cream);padding-block:var(--sec-py)}
+.pricing-head{text-align:center;margin-bottom:clamp(2.5rem,5vw,4rem)}
+.pricing-note-top{text-align:center;font-size:.83rem;color:var(--c-txt-soft);margin-bottom:2rem;display:flex;align-items:center;justify-content:center;gap:.5rem}
+.pricing-note-top::before,.pricing-note-top::after{content:'';display:block;width:40px;height:1px;background:var(--c-parchment)}
+.pricing-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.1rem;max-width:960px;margin-inline:auto}
+.price-card{background:#fff;border-radius:var(--r-lg);padding:clamp(1.8rem,3vw,2.4rem) clamp(1.4rem,2.5vw,2rem);text-align:center;box-shadow:var(--sh-sm);border:1px solid rgba(200,184,154,.28);position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.price-card:hover{transform:translateY(-4px);box-shadow:var(--sh-md)}
+.price-card.featured{background:linear-gradient(148deg,var(--c-forest),#1A2E22);border-color:transparent;box-shadow:0 12px 40px rgba(45,74,53,.32);transform:scale(1.03)}
+.price-card.featured:hover{transform:scale(1.03) translateY(-4px)}
+.price-badge{position:absolute;top:0;right:1.4rem;background:var(--c-amber);color:var(--c-espresso);font-family:'Shippori Mincho B1',serif;font-size:.68rem;font-weight:700;padding:.28rem .85rem;border-radius:0 0 var(--r-xs) var(--r-xs);letter-spacing:.06em}
+.price-plan{font-family:'Shippori Mincho B1',serif;font-size:.82rem;font-weight:600;letter-spacing:.16em;color:var(--c-mocha);display:block;margin-bottom:.8rem}
+.price-card.featured .price-plan{color:rgba(248,244,238,.7)}
+.price-amount{display:flex;align-items:baseline;justify-content:center;gap:.15rem;margin-bottom:.4rem}
+.p-yen{font-family:'Cormorant',serif;font-size:1.2rem;font-weight:500;color:var(--c-mocha)}
+.price-card.featured .p-yen{color:rgba(248,244,238,.65)}
+.p-num{font-family:'Cormorant',serif;font-size:clamp(2.6rem,5vw,3.6rem);font-weight:600;color:var(--c-espresso);letter-spacing:-.02em;line-height:1}
+.price-card.featured .p-num{color:var(--c-cream)}
+.price-hr{width:36px;height:1px;background:var(--c-parchment);margin:1rem auto}
+.price-card.featured .price-hr{background:rgba(248,244,238,.2)}
+.price-detail{font-size:.8rem;color:var(--c-txt-soft);line-height:1.75}
+.price-card.featured .price-detail{color:rgba(248,244,238,.65)}
+.price-footer{text-align:center;margin-top:2rem;font-size:.82rem;color:var(--c-txt-soft)}
+.price-footer strong{color:var(--c-forest);font-weight:600}
+
+/* ── Payment ── */
+#payment{background:var(--c-ivory);padding-block:clamp(3rem,7vw,6rem)}
+.payment-inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:2rem 4rem}
+.pay-label{font-family:'Cormorant',serif;font-size:.78rem;letter-spacing:.35em;text-transform:uppercase;color:var(--c-mocha)}
+.pay-methods{display:flex;flex-wrap:wrap;gap:.7rem}
+.pay-chip{display:inline-flex;align-items:center;gap:.5rem;background:var(--c-cream);border:1px solid rgba(200,184,154,.35);border-radius:var(--r-full);padding:.45rem 1.1rem;font-size:.83rem;color:var(--c-txt-mid);font-weight:500}
+
+/* ── Instructor ── */
+#instructor{background:var(--c-cream);padding-block:var(--sec-py);position:relative;overflow:hidden}
+.instr-inner{display:grid;grid-template-columns:1fr 1fr;gap:clamp(3rem,6vw,6rem);align-items:center}
+.instr-img-wrap{position:relative}
+.instr-img-deco-ring{position:absolute;top:-1.4rem;right:-1.4rem;width:160px;height:160px;border-radius:50%;border:1.5px solid var(--c-leaf);opacity:.3;pointer-events:none}
+.instr-img-deco-blob{position:absolute;bottom:-.8rem;left:-.8rem;width:70px;height:70px;border-radius:50%;background:var(--c-amber);opacity:.14;pointer-events:none}
+.instr-img-frame{border-radius:var(--r-lg);overflow:hidden;aspect-ratio:3/4;box-shadow:var(--sh-lg)}
+.instr-img-frame img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.instr-tag{position:absolute;bottom:1.4rem;left:1.4rem;background:rgba(248,244,238,.95);backdrop-filter:blur(12px);border-radius:var(--r-sm);padding:.85rem 1.2rem;box-shadow:var(--sh-md)}
+.instr-tag-title{font-family:'Shippori Mincho B1',serif;font-size:.95rem;font-weight:700;color:var(--c-espresso);display:block}
+.instr-tag-sub{font-size:.72rem;color:var(--c-mocha);display:block;margin-top:.2rem}
+.instr-content .sec-label{text-align:left}
+.instr-title{font-family:'Shippori Mincho B1',serif;font-size:clamp(1.7rem,3.5vw,2.7rem);font-weight:700;color:var(--c-espresso);line-height:1.35;margin-bottom:1.2rem}
+.instr-bio{font-size:clamp(.88rem,1.6vw,.96rem);color:var(--c-txt-mid);line-height:2.1;font-weight:300;margin-bottom:1.8rem}
+.instr-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem}
+.stat{background:var(--c-ivory);border:1px solid rgba(200,184,154,.28);border-radius:var(--r-sm);padding:1.1rem .8rem;text-align:center}
+.stat-n{font-family:'Cormorant',serif;font-size:2rem;font-weight:600;color:var(--c-forest);display:block;line-height:1;margin-bottom:.25rem}
+.stat-l{font-size:.68rem;color:var(--c-txt-soft);letter-spacing:.04em}
+
+/* ── Area ── */
+#area{background:var(--c-parchment);padding-block:var(--sec-py)}
+.area-inner{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(3rem,6vw,5rem);align-items:center}
+.area-visual{border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--sh-lg);aspect-ratio:4/3;position:relative;background:linear-gradient(145deg,var(--c-ivory),var(--c-parchment))}
+.area-visual img{width:100%;height:100%;object-fit:cover;opacity:.75}
+.area-pin{position:absolute;top:50%;left:50%;transform:translate(-50%,-65%) rotate(-45deg);width:44px;height:44px;background:var(--c-forest);border-radius:50% 50% 50% 0;box-shadow:0 4px 18px rgba(45,74,53,.4)}
+.area-pin::after{content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) rotate(45deg);width:18px;height:18px;background:var(--c-cream);border-radius:50%}
+.area-ring{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:70px;height:70px;border:1.5px solid var(--c-forest);border-radius:50%;animation:areaRing 2.2s ease infinite;opacity:.4}
+.area-content .sec-label{text-align:left}
+.area-title{font-family:'Shippori Mincho B1',serif;font-size:clamp(1.7rem,3.5vw,2.7rem);font-weight:700;color:var(--c-espresso);line-height:1.35;margin-bottom:1.3rem}
+.area-list{display:flex;flex-direction:column;gap:.7rem;margin-bottom:1.4rem}
+.area-list li{display:flex;align-items:center;gap:.75rem;font-size:clamp(.88rem,1.6vw,.97rem);color:var(--c-txt-mid)}
+.area-list li::before{content:'';width:22px;height:22px;border-radius:50%;background:linear-gradient(135deg,var(--c-forest),var(--c-sage));background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpolyline points='3,8 6.5,11.5 13,5' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-size:14px;background-position:center;background-repeat:no-repeat;flex-shrink:0}
+.area-note{font-size:.8rem;color:var(--c-txt-soft);line-height:1.8;background:rgba(255,255,255,.5);border-radius:var(--r-sm);padding:1rem 1.2rem;border:1px solid rgba(200,184,154,.25)}
+
+/* ── FAQ ── */
+#faq{background:var(--c-ivory);padding-block:var(--sec-py)}
+.faq-head{text-align:center;margin-bottom:clamp(2.5rem,5vw,4rem)}
+.faq-list{max-width:740px;margin-inline:auto;display:flex;flex-direction:column;gap:.8rem}
+.faq-item{background:var(--c-cream);border-radius:var(--r-md);border:1px solid rgba(200,184,154,.28);overflow:hidden;box-shadow:var(--sh-xs)}
+.faq-q{width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.35rem 1.5rem;text-align:left;font-family:'Shippori Mincho B1',serif;font-size:.97rem;font-weight:600;color:var(--c-espresso);cursor:pointer;background:none;border:none;transition:background .2s}
+.faq-q:hover{background:rgba(45,74,53,.04)}
+.faq-icon{width:24px;height:24px;border-radius:50%;background:linear-gradient(135deg,var(--c-forest),var(--c-sage));display:grid;place-items:center;flex-shrink:0;transition:transform .35s}
+.faq-icon svg{width:12px;height:12px;stroke:#fff;fill:none;stroke-width:2.5;stroke-linecap:round}
+.faq-item.open .faq-icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .45s ease}
+.faq-a-inner{padding:0 1.5rem 1.35rem;font-size:.88rem;color:var(--c-txt-mid);line-height:2.05;font-weight:300;border-top:1px solid rgba(200,184,154,.2)}
+.faq-item.open .faq-a{max-height:400px}
+.faq-q-lbl{font-family:'Cormorant',serif;font-size:.7rem;letter-spacing:.25em;text-transform:uppercase;color:var(--c-amber);margin-right:.5rem}
+
+/* ── Policies ── */
+#policies{background:var(--c-cream);padding-block:clamp(4rem,8vw,7rem)}
+.policies-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);max-width:880px;margin-inline:auto}
+.policy-card{background:var(--c-ivory);border-radius:var(--r-md);padding:clamp(1.6rem,3vw,2.4rem);border:1px solid rgba(200,184,154,.28);box-shadow:var(--sh-xs)}
+.policy-icon{font-size:1.6rem;margin-bottom:.9rem}
+.policy-title{font-family:'Shippori Mincho B1',serif;font-size:1rem;font-weight:700;color:var(--c-espresso);margin-bottom:1.1rem}
+.policy-list{display:flex;flex-direction:column;gap:.55rem}
+.policy-list li{font-size:.83rem;color:var(--c-txt-mid);line-height:1.75;display:flex;gap:.6rem}
+.policy-list li::before{content:'—';color:var(--c-tan);flex-shrink:0}
+
+/* ── CTA ── */
+#cta{background:linear-gradient(158deg,var(--c-forest) 0%,#1A2E22 100%);padding-block:var(--sec-py);position:relative;overflow:hidden}
+#cta::before{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(170deg,transparent,transparent 12px,rgba(255,255,255,.015) 12px,rgba(255,255,255,.015) 13px)}
+.cta-deco-1{position:absolute;width:clamp(240px,40vw,480px);height:clamp(240px,40vw,480px);border-radius:50%;background:radial-gradient(circle,rgba(184,144,104,.14),transparent 70%);top:-12%;right:-8%;pointer-events:none}
+.cta-deco-2{position:absolute;width:clamp(160px,28vw,320px);height:clamp(160px,28vw,320px);border-radius:50%;background:radial-gradient(circle,rgba(107,158,110,.1),transparent 70%);bottom:-10%;left:-4%;pointer-events:none}
+.cta-inner{position:relative;z-index:2;text-align:center;max-width:680px;margin-inline:auto}
+.cta-inner .sec-label{color:var(--c-amber);justify-content:center}
+.cta-title{font-family:'Shippori Mincho B1',serif;font-size:clamp(2rem,5vw,3.6rem);font-weight:700;color:var(--c-cream);line-height:1.28;letter-spacing:-.02em;margin-bottom:.9rem}
+.cta-sub{font-size:clamp(.9rem,1.8vw,1.05rem);color:rgba(248,244,238,.72);font-weight:300;line-height:1.95;margin-bottom:clamp(2rem,4vw,3rem)}
+.cta-inquiry{background:rgba(248,244,238,.06);border:1px solid rgba(248,244,238,.12);border-radius:var(--r-md);padding:1.5rem 1.8rem;margin-bottom:2rem;text-align:left;max-width:440px;margin-inline:auto}
+.cta-inquiry-ttl{font-family:'Cormorant',serif;font-size:.73rem;letter-spacing:.35em;text-transform:uppercase;color:var(--c-amber);display:block;margin-bottom:.9rem}
+.cta-inquiry-list{display:flex;flex-direction:column;gap:.45rem}
+.cta-inquiry-list li{font-size:.83rem;color:rgba(248,244,238,.75);display:flex;gap:.5rem;line-height:1.6}
+.cta-inquiry-list li::before{content:attr(data-num);font-family:'Cormorant',serif;color:var(--c-amber);font-weight:600;flex-shrink:0;min-width:1.1em}
+.cta-btns{display:flex;flex-direction:column;align-items:center;gap:.9rem}
+.btn-line-lg{display:inline-flex;align-items:center;justify-content:center;gap:.7rem;background:#06C755;color:#fff;font-family:'Shippori Mincho B1',serif;font-size:clamp(1rem,2vw,1.15rem);font-weight:700;letter-spacing:.06em;padding:clamp(1.05rem,2.2vw,1.3rem) clamp(2.2rem,5vw,4rem);border-radius:var(--r-full);transition:background .25s,transform .3s,box-shadow .25s;box-shadow:0 10px 34px rgba(6,199,85,.32);width:100%;max-width:340px}
+.btn-line-lg:hover{background:#04a844;transform:scale(1.03) translateY(-2px);box-shadow:0 14px 44px rgba(6,199,85,.42)}
+.btn-line-lg svg{width:24px;height:24px;fill:#fff;flex-shrink:0}
+.cta-note{font-size:.78rem;color:rgba(248,244,238,.45);line-height:1.8;margin-top:.5rem}
+
+/* ── Footer ── */
+footer{background:var(--c-bark);padding:2.2rem var(--gutter);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem}
+.foot-brand{font-family:'Shippori Mincho B1',serif;font-size:.95rem;font-weight:700;color:var(--c-cream);letter-spacing:.08em}
+.foot-copy{font-size:.72rem;color:rgba(248,244,238,.38);letter-spacing:.05em}
+
+/* ── Float ── */
+.float-cta{position:fixed;bottom:1.6rem;right:1.6rem;z-index:700;opacity:0;transform:translateY(16px) scale(.95);transition:opacity .4s,transform .4s;pointer-events:none}
+.float-cta.show{opacity:1;transform:none;pointer-events:all}
+.float-btn{display:flex;align-items:center;gap:.5rem;background:#06C755;color:#fff;font-family:'Shippori Mincho B1',serif;font-size:.83rem;font-weight:700;padding:.8rem 1.4rem;border-radius:var(--r-full);box-shadow:0 6px 22px rgba(6,199,85,.38);letter-spacing:.05em;transition:transform .2s,box-shadow .2s}
+.float-btn:hover{transform:scale(1.04);box-shadow:0 8px 28px rgba(6,199,85,.48)}
+.float-btn svg{width:18px;height:18px;fill:#fff;flex-shrink:0}
+
+/* ── Animations ── */
+@keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes scrollPulse{0%,100%{opacity:.5}50%{opacity:1}}
+@keyframes areaRing{0%{transform:translate(-50%,-50%) scale(1);opacity:.4}100%{transform:translate(-50%,-50%) scale(2.4);opacity:0}}
+
+/* ── Responsive ── */
+@media(max-width:760px){
+  .lessons-inner{grid-template-columns:1fr}
+  .instr-inner{grid-template-columns:1fr}
+  .area-inner{grid-template-columns:1fr}
+  .policies-grid{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+  .reasons-grid{grid-template-columns:1fr}
+  .pricing-grid{grid-template-columns:1fr 1fr}
+  .price-card.featured{transform:scale(1.015)}
+}
+@media(max-width:420px){
+  .pricing-grid{grid-template-columns:1fr}
+  .hero-cta{flex-direction:column;width:100%}
+  .btn-primary,.btn-line{justify-content:center;width:100%}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav" role="navigation" aria-label="メインナビゲーション">
+  <a href="#hero" class="nav-brand" aria-label="おうちギターレッスン トップへ">
+    <span class="nav-brand-icon" aria-hidden="true">♪</span>
+    おうちギターレッスン
+  </a>
+  <a href="#cta" class="nav-btn">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63h2.386c.349 0 .63.285.63.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.281.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+    LINEで無料相談
+  </a>
+</nav>
+
+<!-- HERO -->
+<section id="hero" aria-label="ヒーロー">
+  <div class="hero-bg" aria-hidden="true">
+    <div class="hero-glow-1"></div>
+    <div class="hero-glow-2"></div>
+  </div>
+  <svg class="hero-deco-guitar" aria-hidden="true" viewBox="0 0 280 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <ellipse cx="140" cy="350" rx="105" ry="125" fill="#4A3728"/>
+    <ellipse cx="140" cy="350" rx="76" ry="91" fill="none" stroke="#8C7456" stroke-width="1.5"/>
+    <circle cx="140" cy="350" r="33" fill="none" stroke="#8C7456" stroke-width="1.5"/>
+    <rect x="129" y="90" width="22" height="272" rx="7" fill="#4A3728"/>
+    <rect x="103" y="88" width="74" height="28" rx="5" fill="#8C7456"/>
+    <rect x="112" y="52" width="56" height="50" rx="7" fill="#4A3728"/>
+    <line x1="140" y1="90" x2="140" y2="365" stroke="#8C7456" stroke-width="1.2" opacity=".4"/>
+    <line x1="126" y1="90" x2="126" y2="365" stroke="#8C7456" stroke-width=".6" opacity=".2"/>
+    <line x1="154" y1="90" x2="154" y2="365" stroke="#8C7456" stroke-width=".6" opacity=".2"/>
+  </svg>
+  <div class="wrap hero-inner">
+    <div class="hero-eyebrow"><span aria-hidden="true"></span>Home Guitar Lesson — Nagoya Area<span aria-hidden="true"></span></div>
+    <h1 class="hero-h1">ギターを<br><mark>持ち運ばなくて</mark><br>OK</h1>
+    <p class="hero-body">ギターを始めてみたい方へ。<br><strong>昔買ったギターが眠っていませんか？</strong><br>ご自宅でリラックスしながら学べる、<br>訪問型ギターレッスンです。</p>
+    <div class="hero-cta">
+      <a href="#cta" class="btn-primary"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>体験レッスンを申し込む</a>
+      <a href="#cta" class="btn-line"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63h2.386c.349 0 .63.285.63.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.281.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>LINEで問い合わせる</a>
+    </div>
+    <p class="hero-price-note">体験レッスン 60分 <strong>1,000円</strong>　・　入会金なし　・　教材費なし</p>
+  </div>
+  <div class="hero-scroll" aria-hidden="true"><span class="scroll-label">Scroll</span><div class="scroll-track"></div></div>
+</section>
+
+<!-- WORRIES -->
+<section id="worries" aria-labelledby="h-worries">
+  <div class="wrap">
+    <div class="worries-head reveal">
+      <span class="sec-label">Your Worries</span>
+      <h2 class="sec-title" id="h-worries">こんなお悩み<br>ありませんか？</h2>
+      <div class="rule center"></div>
+    </div>
+    <div class="worry-grid">
+      <div class="worry-card reveal reveal-d1"><div class="worry-icon" aria-hidden="true">🎸</div><div><p class="worry-text">ギターを買ったけど続かなかった</p><span class="worry-sub">眠ったままのギターはありませんか</span></div></div>
+      <div class="worry-card reveal reveal-d2"><div class="worry-icon" aria-hidden="true">✋</div><div><p class="worry-text">Fコードで挫折してしまった</p><span class="worry-sub">コツさえ分かれば必ず押さえられます</span></div></div>
+      <div class="worry-card reveal reveal-d3"><div class="worry-icon" aria-hidden="true">❓</div><div><p class="worry-text">何から練習すればいいかわからない</p><span class="worry-sub">あなたに合った順序で進めます</span></div></div>
+      <div class="worry-card reveal reveal-d4"><div class="worry-icon" aria-hidden="true">🎤</div><div><p class="worry-text">弾き語りをしてみたい</p><span class="worry-sub">好きな曲で弾き語りを目指せます</span></div></div>
+      <div class="worry-card reveal reveal-d5"><div class="worry-icon" aria-hidden="true">🌱</div><div><p class="worry-text">趣味を始めたい</p><span class="worry-sub">ギターは何歳からでも楽しめます</span></div></div>
+      <div class="worry-card reveal reveal-d6"><div class="worry-icon" aria-hidden="true">🔄</div><div><p class="worry-text">昔ギターを、また再開したい</p><span class="worry-sub">ブランクがあっても大歓迎です</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- REASONS -->
+<section id="reasons" aria-labelledby="h-reasons">
+  <div class="wrap">
+    <div class="reasons-head reveal">
+      <span class="sec-label">Why Choose Us</span>
+      <h2 class="sec-title" id="h-reasons">おうちギターレッスンが<br>選ばれる理由</h2>
+      <div class="rule center"></div>
+    </div>
+    <div class="reasons-grid">
+      <div class="reason-card reveal reveal-d1"><div class="reason-num">01</div><div class="reason-icon" aria-hidden="true">🏠</div><h3 class="reason-title">ご自宅へ出張します</h3><p class="reason-desc">ギターを持ち運ぶ必要は一切ありません。先生がお宅まで伺うので、移動の手間なくリラックスした環境でレッスンが受けられます。</p></div>
+      <div class="reason-card reveal reveal-d2"><div class="reason-num">02</div><div class="reason-icon" aria-hidden="true">🌿</div><h3 class="reason-title">楽譜が読めなくても大丈夫</h3><p class="reason-desc">TAB譜という図を使ったわかりやすい方法で進めます。楽譜の読み方から丁寧に説明しますので、まったくの初心者でも安心です。</p></div>
+      <div class="reason-card reveal reveal-d3"><div class="reason-num">03</div><div class="reason-icon" aria-hidden="true">🎵</div><h3 class="reason-title">好きな曲で学べる</h3><p class="reason-desc">「あの曲を弾けるようになりたい！」そんな目標がモチベーションになります。ご希望の曲を軸にカリキュラムを組み立てます。</p></div>
+      <div class="reason-card reveal reveal-d4"><div class="reason-num">04</div><div class="reason-icon" aria-hidden="true">🎓</div><h3 class="reason-title">現役音楽教室講師</h3><p class="reason-desc">ギター歴20年以上、現役の音楽教室講師が担当します。初心者指導の実績が豊富で、つまずきやすいポイントを熟知しています。</p></div>
+      <div class="reason-card reveal reveal-d5"><div class="reason-num">05</div><div class="reason-icon" aria-hidden="true">✨</div><h3 class="reason-title">入会金・教材費なし</h3><p class="reason-desc">余計な費用は一切いただきません。体験レッスンから気軽にスタートでき、合わなければそれでも大丈夫です。</p></div>
+      <div class="reason-card reveal reveal-d6"><div class="reason-num">06</div><div class="reason-icon" aria-hidden="true">😊</div><h3 class="reason-title">楽しく続けることを最優先</h3><p class="reason-desc">厳しいノルマや宿題はありません。「楽しい」という気持ちを大切にしながら、長く続けられるレッスンを目指しています。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- LESSONS -->
+<section id="lessons" aria-labelledby="h-lessons">
+  <div class="wrap">
+    <div class="lessons-inner">
+      <div class="lessons-img reveal">
+        <img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=800&q=78&auto=format&fit=crop&crop=bottom" alt="ギターを弾く手元" loading="lazy" width="800" height="1067">
+        <div class="lessons-img-overlay" aria-hidden="true"></div>
+      </div>
+      <div class="lessons-content">
+        <div class="reveal reveal-d2">
+          <span class="sec-label">Lesson Content</span>
+          <h2 class="sec-title" id="h-lessons">レッスン内容</h2>
+          <div class="rule"></div>
+        </div>
+        <div class="lesson-tags reveal reveal-d3">
+          <span class="ltag"><span class="ltag-dot" aria-hidden="true"></span>コード</span>
+          <span class="ltag"><span class="ltag-dot" aria-hidden="true"></span>ストローク</span>
+          <span class="ltag"><span class="ltag-dot" aria-hidden="true"></span>リズム</span>
+          <span class="ltag"><span class="ltag-dot" aria-hidden="true"></span>弾き語り</span>
+          <span class="ltag"><span class="ltag-dot" aria-hidden="true"></span>耳コピ</span>
+          <span class="ltag"><span class="ltag-dot" aria-hidden="true"></span>アドリブ基礎</span>
+          <span class="ltag"><span class="ltag-dot" aria-hidden="true"></span>好きな曲のコピー</span>
+          <span class="ltag"><span class="ltag-dot" aria-hidden="true"></span>練習方法相談</span>
+          <span class="ltag"><span class="ltag-dot" aria-hidden="true"></span>ギター選び相談</span>
+        </div>
+        <div class="genre-wrap reveal reveal-d4">
+          <span class="genre-label-txt">Genres</span>
+          <div class="genre-tags">
+            <span class="gtag">J-POP</span><span class="gtag">ロック</span><span class="gtag">弾き語り</span>
+            <span class="gtag">ジャズ</span><span class="gtag">クラシック</span><span class="gtag">アコギ</span>
+            <span class="gtag">エレキ</span><span class="gtag">初心者〜経験者</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOR WHOM -->
+<section id="forwho" aria-labelledby="h-forwho">
+  <div class="wrap">
+    <div class="forwho-head reveal">
+      <span class="sec-label">For You</span>
+      <h2 class="sec-title" id="h-forwho">こんな方に<br>おすすめです</h2>
+      <div class="rule center"></div>
+    </div>
+    <div class="forwho-grid">
+      <div class="forwho-item reveal reveal-d1"><div class="forwho-check" aria-hidden="true"><svg viewBox="0 0 16 16"><polyline points="3,8 6.5,11.5 13,5"/></svg></div><span class="forwho-txt">これからギターを始めたい</span></div>
+      <div class="forwho-item reveal reveal-d2"><div class="forwho-check" aria-hidden="true"><svg viewBox="0 0 16 16"><polyline points="3,8 6.5,11.5 13,5"/></svg></div><span class="forwho-txt">弾き語りをしてみたい</span></div>
+      <div class="forwho-item reveal reveal-d3"><div class="forwho-check" aria-hidden="true"><svg viewBox="0 0 16 16"><polyline points="3,8 6.5,11.5 13,5"/></svg></div><span class="forwho-txt">仕事以外の趣味を作りたい</span></div>
+      <div class="forwho-item reveal reveal-d4"><div class="forwho-check" aria-hidden="true"><svg viewBox="0 0 16 16"><polyline points="3,8 6.5,11.5 13,5"/></svg></div><span class="forwho-txt">昔ギターをやっていた</span></div>
+      <div class="forwho-item reveal reveal-d5"><div class="forwho-check" aria-hidden="true"><svg viewBox="0 0 16 16"><polyline points="3,8 6.5,11.5 13,5"/></svg></div><span class="forwho-txt">ジャズにも挑戦してみたい</span></div>
+      <div class="forwho-item reveal reveal-d6"><div class="forwho-check" aria-hidden="true"><svg viewBox="0 0 16 16"><polyline points="3,8 6.5,11.5 13,5"/></svg></div><span class="forwho-txt">独学では続かなかった</span></div>
+      <div class="forwho-item reveal reveal-d1"><div class="forwho-check" aria-hidden="true"><svg viewBox="0 0 16 16"><polyline points="3,8 6.5,11.5 13,5"/></svg></div><span class="forwho-txt">好きな曲を弾けるようになりたい</span></div>
+      <div class="forwho-item reveal reveal-d2"><div class="forwho-check" aria-hidden="true"><svg viewBox="0 0 16 16"><polyline points="3,8 6.5,11.5 13,5"/></svg></div><span class="forwho-txt">30代〜60代の大人の方</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" aria-labelledby="h-pricing">
+  <div class="wrap">
+    <div class="pricing-head reveal">
+      <span class="sec-label">Pricing</span>
+      <h2 class="sec-title" id="h-pricing">料金プラン</h2>
+      <div class="rule center"></div>
+    </div>
+    <p class="pricing-note-top reveal">入会金なし・教材費なし・いつでも休会可能</p>
+    <div class="pricing-grid">
+      <div class="price-card reveal reveal-d1">
+        <span class="price-plan">初回体験</span>
+        <div class="price-amount"><span class="p-yen">¥</span><span class="p-num">1,000</span></div>
+        <div class="price-hr"></div>
+        <p class="price-detail">60分 / 1回<br>初回限定・お気軽にどうぞ</p>
+      </div>
+      <div class="price-card reveal reveal-d2">
+        <span class="price-plan">月1回プラン</span>
+        <div class="price-amount"><span class="p-yen">¥</span><span class="p-num">5,500</span></div>
+        <div class="price-hr"></div>
+        <p class="price-detail">60分 × 1回<br>まずは月1回からどうぞ</p>
+      </div>
+      <div class="price-card featured reveal reveal-d3">
+        <span class="price-badge">人気No.1</span>
+        <span class="price-plan">月2回プラン</span>
+        <div class="price-amount"><span class="p-yen">¥</span><span class="p-num">9,800</span></div>
+        <div class="price-hr"></div>
+        <p class="price-detail">60分 × 2回<br>無理なく続けられる定番コース</p>
+      </div>
+      <div class="price-card reveal reveal-d4">
+        <span class="price-plan">月4回プラン</span>
+        <div class="price-amount"><span class="p-yen">¥</span><span class="p-num">17,800</span></div>
+        <div class="price-hr"></div>
+        <p class="price-detail">60分 × 4回<br>しっかり上達したい方に</p>
+      </div>
+      <div class="price-card reveal reveal-d5">
+        <span class="price-plan">単発レッスン</span>
+        <div class="price-amount"><span class="p-yen">¥</span><span class="p-num">5,500</span></div>
+        <div class="price-hr"></div>
+        <p class="price-detail">60分 / 1回<br>スポットで受けたい方に</p>
+      </div>
+    </div>
+    <p class="price-footer reveal">すべての料金は<strong>税込</strong>です。将来的にクレジットカード自動決済にも対応予定です。</p>
+  </div>
+</section>
+
+<!-- PAYMENT -->
+<section id="payment" aria-label="お支払い方法">
+  <div class="wrap">
+    <div class="payment-inner reveal">
+      <span class="pay-label">Payment</span>
+      <div class="pay-methods">
+        <span class="pay-chip">💴 現金</span>
+        <span class="pay-chip">📱 PayPay</span>
+        <span class="pay-chip">🔜 クレジットカード（準備中）</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTRUCTOR -->
+<section id="instructor" aria-labelledby="h-instructor">
+  <div class="wrap">
+    <div class="instr-inner">
+      <div class="instr-img-wrap reveal">
+        <div class="instr-img-deco-ring" aria-hidden="true"></div>
+        <div class="instr-img-deco-blob" aria-hidden="true"></div>
+        <div class="instr-img-frame">
+          <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=700&q=78&auto=format&fit=crop&crop=top" alt="ギターを弾く講師の手元" loading="lazy" width="700" height="933">
+          <div class="instr-tag"><span class="instr-tag-title">ギター講師</span><span class="instr-tag-sub">おうちギターレッスン 代表</span></div>
+        </div>
+      </div>
+      <div class="instr-content">
+        <div class="reveal reveal-d2">
+          <span class="sec-label">Instructor</span>
+          <h2 class="instr-title" id="h-instructor">ギターが大好きな<br>プロ講師が<br>お宅まで伺います</h2>
+        </div>
+        <p class="instr-bio reveal reveal-d3">ギター歴20年以上。現役の音楽教室講師として、多くの生徒さんの「弾いてみたい！」という気持ちをサポートしてきました。<br><br>ポップス・ロック・弾き語り・ジャズ・クラシックまで幅広く対応。「楽しく続けること」を何よりも大切にしており、一人ひとりのペースに合わせた丁寧な指導が強みです。<br><br>「Fコードが苦手」「昔やめてしまった」そんな方も、ぜひお気軽にご相談ください。</p>
+        <div class="instr-stats reveal reveal-d4">
+          <div class="stat"><span class="stat-n">20<sup style="font-size:.6em">年+</sup></span><span class="stat-l">ギター歴</span></div>
+          <div class="stat"><span class="stat-n">500<sup style="font-size:.6em">+</sup></span><span class="stat-l">指導実績</span></div>
+          <div class="stat"><span class="stat-n">★4.9</span><span class="stat-l">満足度</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AREA -->
+<section id="area" aria-labelledby="h-area">
+  <div class="wrap">
+    <div class="area-inner">
+      <div class="area-visual reveal" role="img" aria-label="名古屋市近郊エリア">
+        <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?w=700&q=75&auto=format&fit=crop" alt="名古屋市近郊エリアのイメージ" loading="lazy" width="700" height="525">
+        <div class="area-pin" aria-hidden="true"></div>
+        <div class="area-ring" aria-hidden="true"></div>
+      </div>
+      <div class="area-content">
+        <div class="reveal reveal-d2">
+          <span class="sec-label">Service Area</span>
+          <h2 class="area-title" id="h-area">名古屋市近郊へ<br>出張します</h2>
+        </div>
+        <ul class="area-list reveal reveal-d3">
+          <li>名古屋市全域</li>
+          <li>春日井市・小牧市・一宮市</li>
+          <li>尾張旭市・長久手市・日進市</li>
+          <li>東海市・大府市・刈谷市</li>
+          <li>その他のエリアはご相談ください</li>
+        </ul>
+        <div class="area-note reveal reveal-d4"><strong style="color:var(--c-forest);font-size:.85rem;">交通費について</strong><br>一定範囲内は交通費無料。遠方の場合は別途ご相談の上、実費をいただく場合があります。まずはお気軽にLINEでご連絡ください。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" aria-labelledby="h-faq">
+  <div class="wrap">
+    <div class="faq-head reveal">
+      <span class="sec-label">FAQ</span>
+      <h2 class="sec-title" id="h-faq">よくあるご質問</h2>
+      <div class="rule center"></div>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false"><span><span class="faq-q-lbl" aria-hidden="true">Q</span>ギター未経験でも大丈夫ですか？</span><span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 16 16"><line x1="8" y1="3" x2="8" y2="13"/><line x1="3" y1="8" x2="13" y2="8"/></svg></span></button>
+        <div class="faq-a"><div class="faq-a-inner">もちろん大丈夫です。まったくの初心者の方を最も多くご指導してきました。ギターの持ち方・チューニングの方法など、最初の一歩から丁寧にお伝えします。楽譜が読めなくても問題ありません。</div></div>
+      </div>
+      <div class="faq-item reveal reveal-d1">
+        <button class="faq-q" aria-expanded="false"><span><span class="faq-q-lbl" aria-hidden="true">Q</span>子供でも受講できますか？</span><span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 16 16"><line x1="8" y1="3" x2="8" y2="13"/><line x1="3" y1="8" x2="13" y2="8"/></svg></span></button>
+        <div class="faq-a"><div class="faq-a-inner">基本的には大人の方（中学生以上）を対象としています。小学生以下のお子さまについてはご相談ください。保護者の方が同席いただければ対応できる場合があります。</div></div>
+      </div>
+      <div class="faq-item reveal reveal-d2">
+        <button class="faq-q" aria-expanded="false"><span><span class="faq-q-lbl" aria-hidden="true">Q</span>アコギとエレキ、両方対応していますか？</span><span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 16 16"><line x1="8" y1="3" x2="8" y2="13"/><line x1="3" y1="8" x2="13" y2="8"/></svg></span></button>
+        <div class="faq-a"><div class="faq-a-inner">はい、アコースティックギターもエレキギターも対応しています。どちらを始めるか迷っている場合は、目標や好きな音楽ジャンルをお聞きした上でアドバイスします。</div></div>
+      </div>
+      <div class="faq-item reveal reveal-d3">
+        <button class="faq-q" aria-expanded="false"><span><span class="faq-q-lbl" aria-hidden="true">Q</span>ギターを持っていないのですが…</span><span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 16 16"><line x1="8" y1="3" x2="8" y2="13"/><line x1="3" y1="8" x2="13" y2="8"/></svg></span></button>
+        <div class="faq-a"><div class="faq-a-inner">体験レッスンの際は貸し出しも可能です（要事前連絡）。また、ご予算や目的に合わせたギター選びのアドバイスも行っていますので、購入前にご相談ください。</div></div>
+      </div>
+      <div class="faq-item reveal reveal-d4">
+        <button class="faq-q" aria-expanded="false"><span><span class="faq-q-lbl" aria-hidden="true">Q</span>体験レッスン後に断っても大丈夫ですか？</span><span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 16 16"><line x1="8" y1="3" x2="8" y2="13"/><line x1="3" y1="8" x2="13" y2="8"/></svg></span></button>
+        <div class="faq-a"><div class="faq-a-inner">もちろんです。無理な勧誘や引き止めは一切しません。体験レッスン後は「続けたい」と思った場合にのみ、次のステップをご案内します。お断りの連絡も不要です。</div></div>
+      </div>
+      <div class="faq-item reveal reveal-d5">
+        <button class="faq-q" aria-expanded="false"><span><span class="faq-q-lbl" aria-hidden="true">Q</span>レッスン場所はどこですか？</span><span class="faq-icon" aria-hidden="true"><svg viewBox="0 0 16 16"><line x1="8" y1="3" x2="8" y2="13"/><line x1="3" y1="8" x2="13" y2="8"/></svg></span></button>
+        <div class="faq-a"><div class="faq-a-inner">基本的にはご自宅への出張レッスンです。お部屋の広さは問いません。ギターが弾けるスペースがあれば大丈夫です。ご自宅への訪問が難しい場合はご相談ください。</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- POLICIES -->
+<section id="policies" aria-labelledby="h-policies">
+  <div class="wrap">
+    <h2 class="sr-only" id="h-policies">各種ポリシー</h2>
+    <div class="policies-grid">
+      <div class="policy-card reveal">
+        <div class="policy-icon" aria-hidden="true">📋</div>
+        <h3 class="policy-title">キャンセルポリシー</h3>
+        <ul class="policy-list">
+          <li>前日までのキャンセル：無料</li>
+          <li>当日キャンセル：レッスン料の50%</li>
+          <li>無断キャンセル：レッスン料の100%</li>
+          <li>体調不良の場合はご相談ください</li>
+        </ul>
+      </div>
+      <div class="policy-card reveal reveal-d2">
+        <div class="policy-icon" aria-hidden="true">🔒</div>
+        <h3 class="policy-title">プライバシーポリシー</h3>
+        <ul class="policy-list">
+          <li>取得した個人情報はレッスン運営のみに使用します</li>
+          <li>第三者への提供・販売は一切行いません</li>
+          <li>LINEでの連絡内容は外部共有しません</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section id="cta" aria-labelledby="h-cta">
+  <div class="cta-deco-1" aria-hidden="true"></div>
+  <div class="cta-deco-2" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="cta-inner">
+      <div class="reveal">
+        <span class="sec-label">Contact</span>
+        <h2 class="cta-title" id="h-cta">ギターのある暮らしを<br>始めてみませんか？</h2>
+        <p class="cta-sub">まずは体験レッスンからお気軽にどうぞ。<br>LINEでのご連絡が最も早く対応できます。<br>返信は通常24時間以内、強引な勧誘は一切しません。</p>
+      </div>
+      <div class="cta-inquiry reveal reveal-d2">
+        <span class="cta-inquiry-ttl">お問い合わせ時にお知らせください</span>
+        <ul class="cta-inquiry-list">
+          <li data-num="①">お名前</li>
+          <li data-num="②">ギター経験（初心者 / 経験あり / 再開）</li>
+          <li data-num="③">お住まいの地域</li>
+          <li data-num="④">ご希望の日時（複数あると調整しやすいです）</li>
+        </ul>
+      </div>
+      <div class="cta-btns reveal reveal-d3">
+        <a href="https://lin.ee/XXXXXXX" class="btn-line-lg" rel="noopener" aria-label="LINE公式アカウントで問い合わせる">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63h2.386c.349 0 .63.285.63.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.281.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+          LINEで無料相談する
+        </a>
+        <p class="cta-note">体験レッスン 60分 1,000円　・　入会金なし　・　教材費なし<br>返信24時間以内　・　勧誘なし　・　断っても大丈夫</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer role="contentinfo">
+  <span class="foot-brand">おうちギターレッスン</span>
+  <p class="foot-copy">© 2026 おうちギターレッスン. All Rights Reserved.</p>
+</footer>
+
+<!-- FLOATING CTA -->
+<div class="float-cta" id="floatCta">
+  <a href="#cta" class="float-btn" aria-label="LINEで相談（フローティング）">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63h2.386c.349 0 .63.285.63.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.281.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+    LINE で相談
+  </a>
+</div>
+
+<script>
+'use strict';
+(function(){
+  var nav=document.getElementById('nav'),t=false;
+  window.addEventListener('scroll',function(){if(!t){requestAnimationFrame(function(){nav.classList.toggle('scrolled',window.scrollY>50);t=false});t=true}},{passive:true});
+})();
+(function(){
+  var btn=document.getElementById('floatCta'),t=false;
+  window.addEventListener('scroll',function(){if(!t){requestAnimationFrame(function(){btn.classList.toggle('show',window.scrollY>500);t=false});t=true}},{passive:true});
+})();
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(el){el.classList.add('in')});return}
+  var io=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:0.1,rootMargin:'0px 0px -36px 0px'});
+  els.forEach(function(el){io.observe(el)});
+})();
+(function(){
+  var items=document.querySelectorAll('.faq-item');
+  items.forEach(function(item){
+    item.querySelector('.faq-q').addEventListener('click',function(){
+      var open=item.classList.contains('open');
+      items.forEach(function(i){i.classList.remove('open');i.querySelector('.faq-q').setAttribute('aria-expanded','false')});
+      if(!open){item.classList.add('open');this.setAttribute('aria-expanded','true')}
+    });
+  });
+})();
+document.querySelectorAll('a[href^="#"]').forEach(function(a){
+  a.addEventListener('click',function(e){
+    var t=document.querySelector(this.getAttribute('href'));
+    if(t){e.preventDefault();window.scrollTo({top:t.getBoundingClientRect().top+window.scrollY-64,behavior:'smooth'})}
+  });
+});
+</script>
+</body>
+</html>
